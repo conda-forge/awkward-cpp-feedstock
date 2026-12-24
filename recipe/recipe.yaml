@@ -1,5 +1,5 @@
 context:
-  version: "59"
+  version: "60"
 
 package:
   name: awkward-cpp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/awkward-cpp/awkward_cpp-${{ version }}.tar.gz
-  sha256: 4fb41567fc36ac2791630a138172abc4ea2875aa109055eaf7bfc6538455f5ab
+  sha256: 573e0e03723ac45d983885038151da6846b4ae29831dd6165dad72aab94a5daf
 
 build:
   number: 0

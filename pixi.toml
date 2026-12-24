@@ -5,7 +5,7 @@
 
 [workspace]
 name = "awkward-cpp-feedstock"
-version = "2026.11.6"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/awkward-cpp-feedstock"
 authors = ["@conda-forge/awkward-cpp"]
 channels = ["conda-forge"]
